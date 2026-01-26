@@ -4,7 +4,7 @@ Go + Gin フレームワークを使用したシンプルなREST APIプロジェ
 
 ## 🚀 Features
 
-- **Go 1.22** + **Gin Framework** によるREST API
+- **Go 1.24** + **Gin Framework** によるREST API
 - **Dev Container** による開発環境の一貫性
 - **GitHub Actions** による自動CI/CD
 - ユニットテストとカバレッジレポート
@@ -21,7 +21,7 @@ Go + Gin フレームワークを使用したシンプルなREST APIプロジェ
 - Remote - Containers 拡張機能
 
 ### Option 2: ローカル開発
-- Go 1.21 以上
+- Go 1.24 以上
 - Git
 
 ## 🛠️ Getting Started
